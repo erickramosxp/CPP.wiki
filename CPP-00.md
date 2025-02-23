@@ -6,3 +6,5 @@
 - Static
 - Const
 - Other basic stuf
+
+# Namespaces
